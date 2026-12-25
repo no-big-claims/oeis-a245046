@@ -1,0 +1,20 @@
+Unconditional Lean 4.34.1 Formalization of OEIS A245046 (`no-big-claims/oeis-a245046`)
+Copyright 2026 Guillaume (GitHub: ijointables / org: no-big-claims)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party attributions
+------------------------
+1. Upstream statement (`OMAStatements/S_oeis_a245046.lean`) and reduction (`OMAReductions/R_oeis_a245046_R1.lean`):
+   Unmodified files from Left to Solve (https://github.com/lefttosolve2/open-math-agents), Apache License 2.0.
+   Original conjecture: OEIS A245046 (https://oeis.org/A245046), Michel Lagneau (Jul 2014), Credit: Sudharsan Rajendiran.
+   Prior Left to Solve reductions credited:
+   - `@Air-crypto`: `reductions/oeis-a245046.R1.lean` (parity split and bounded-width even-gap reduction).
+   - `@mdunn416`: `reductions/oeis-a245046.R2.lean` (fixed-factor elliptic cubic reduction used in `Row4Siegel.lean`).
+
+2. External Lean dependency (`OAI/`):
+   Fetched separately by `scripts/setup.sh` from https://github.com/openai/math at pinned commit
+   `25d68c071b4859f800ddbe07a3d51f37830104d2` (`OAI.NumberTheory.Beal`, `OAI.NumberTheory.ABC`, `OAI.NumberTheory.Vojta`).
+
+3. Shared spectral height engine (`TwoBand/{Jets,Archimedean,Calibration,Volume,Height,Core,Quadratic}`):
+   Linked from `no-big-claims/twoband` for Piece 1 (full proof). Not required for `--opposite-only`.
